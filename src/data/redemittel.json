@@ -1,0 +1,298 @@
+{
+  "categories": [
+    {
+      "id": "meinungen",
+      "name": "Meinungen äußern",
+      "nameEn": "Expressing Opinions",
+      "icon": "MessageSquare"
+    },
+    {
+      "id": "zustimmung",
+      "name": "Zustimmung & Ablehnung",
+      "nameEn": "Agreement & Disagreement",
+      "icon": "ThumbsUp"
+    },
+    {
+      "id": "vorschlaege",
+      "name": "Vorschläge machen",
+      "nameEn": "Making Suggestions",
+      "icon": "Lightbulb"
+    },
+    {
+      "id": "beschwerden",
+      "name": "Beschwerden",
+      "nameEn": "Complaints",
+      "icon": "AlertTriangle"
+    },
+    {
+      "id": "planung",
+      "name": "Planung & Organisation",
+      "nameEn": "Planning & Organization",
+      "icon": "Calendar"
+    },
+    {
+      "id": "erzaehlen",
+      "name": "Erzählen & Berichten",
+      "nameEn": "Narrating & Reporting",
+      "icon": "BookOpen"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "m1",
+      "category": "meinungen",
+      "german": "Meiner Meinung nach ist es wichtig, dass...",
+      "english": "In my opinion, it is important that...",
+      "register": "general",
+      "example": "Meiner Meinung nach ist es wichtig, dass wir mehr Sport treiben."
+    },
+    {
+      "id": "m2",
+      "category": "meinungen",
+      "german": "Ich bin der Meinung, dass...",
+      "english": "I am of the opinion that...",
+      "register": "formal",
+      "example": "Ich bin der Meinung, dass die Regierung mehr tun sollte."
+    },
+    {
+      "id": "m3",
+      "category": "meinungen",
+      "german": "Ich finde, dass...",
+      "english": "I think/find that...",
+      "register": "informal",
+      "example": "Ich finde, dass das Essen hier super ist."
+    },
+    {
+      "id": "m4",
+      "category": "meinungen",
+      "german": "Ich glaube, dass...",
+      "english": "I believe that...",
+      "register": "general",
+      "example": "Ich glaube, dass es morgen regnen wird."
+    },
+    {
+      "id": "m5",
+      "category": "meinungen",
+      "german": "Aus meiner Sicht...",
+      "english": "From my point of view...",
+      "register": "formal",
+      "example": "Aus meiner Sicht sollten wir das Projekt fortsetzen."
+    },
+    {
+      "id": "m6",
+      "category": "meinungen",
+      "german": "Ich bin davon überzeugt, dass...",
+      "english": "I am convinced that...",
+      "register": "formal",
+      "example": "Ich bin davon überzeugt, dass Bildung der Schlüssel zum Erfolg ist."
+    },
+    {
+      "id": "z1",
+      "category": "zustimmung",
+      "german": "Da haben Sie völlig Recht.",
+      "english": "You are absolutely right.",
+      "register": "formal",
+      "example": "Da haben Sie völlig Recht, das ist ein großes Problem."
+    },
+    {
+      "id": "z2",
+      "category": "zustimmung",
+      "german": "Ich stimme Ihnen/dir zu.",
+      "english": "I agree with you.",
+      "register": "general",
+      "example": "Ich stimme dir zu, wir sollten früher anfangen."
+    },
+    {
+      "id": "z3",
+      "category": "zustimmung",
+      "german": "Das sehe ich genauso.",
+      "english": "I see it the same way.",
+      "register": "general",
+      "example": "Das sehe ich genauso, die Lösung ist gut."
+    },
+    {
+      "id": "z4",
+      "category": "zustimmung",
+      "german": "Da bin ich anderer Meinung.",
+      "english": "I have a different opinion on that.",
+      "register": "formal",
+      "example": "Da bin ich anderer Meinung, ich denke, es gibt bessere Wege."
+    },
+    {
+      "id": "z5",
+      "category": "zustimmung",
+      "german": "Das stimmt schon, aber...",
+      "english": "That's true, but...",
+      "register": "general",
+      "example": "Das stimmt schon, aber wir müssen auch an die Kosten denken."
+    },
+    {
+      "id": "z6",
+      "category": "zustimmung",
+      "german": "Ja, eh!",
+      "english": "Yeah, of course! (Austrian)",
+      "register": "austrian",
+      "example": "Ja, eh! Das hab ich mir auch gedacht."
+    },
+    {
+      "id": "v1",
+      "category": "vorschlaege",
+      "german": "Ich schlage vor, dass wir...",
+      "english": "I suggest that we...",
+      "register": "formal",
+      "example": "Ich schlage vor, dass wir morgen um 9 Uhr anfangen."
+    },
+    {
+      "id": "v2",
+      "category": "vorschlaege",
+      "german": "Wir könnten doch...",
+      "english": "We could...",
+      "register": "informal",
+      "example": "Wir könnten doch ins Kino gehen."
+    },
+    {
+      "id": "v3",
+      "category": "vorschlaege",
+      "german": "Wie wäre es, wenn wir...?",
+      "english": "How about if we...?",
+      "register": "general",
+      "example": "Wie wäre es, wenn wir zusammen kochen?"
+    },
+    {
+      "id": "v4",
+      "category": "vorschlaege",
+      "german": "Was halten Sie davon, wenn...?",
+      "english": "What do you think about if...?",
+      "register": "formal",
+      "example": "Was halten Sie davon, wenn wir das Meeting verschieben?"
+    },
+    {
+      "id": "v5",
+      "category": "vorschlaege",
+      "german": "Hättest du Lust, ...?",
+      "english": "Would you like to...?",
+      "register": "informal",
+      "example": "Hättest du Lust, am Wochenende wandern zu gehen?"
+    },
+    {
+      "id": "b1",
+      "category": "beschwerden",
+      "german": "Ich möchte mich beschweren über...",
+      "english": "I would like to complain about...",
+      "register": "formal",
+      "example": "Ich möchte mich beschweren über den schlechten Service."
+    },
+    {
+      "id": "b2",
+      "category": "beschwerden",
+      "german": "Leider muss ich Ihnen mitteilen, dass...",
+      "english": "Unfortunately, I must inform you that...",
+      "register": "formal",
+      "example": "Leider muss ich Ihnen mitteilen, dass das Produkt defekt ist."
+    },
+    {
+      "id": "b3",
+      "category": "beschwerden",
+      "german": "Das kann doch nicht sein!",
+      "english": "That can't be right!",
+      "register": "informal",
+      "example": "Das kann doch nicht sein! Ich habe gestern bestellt!"
+    },
+    {
+      "id": "b4",
+      "category": "beschwerden",
+      "german": "Ich bin sehr enttäuscht von...",
+      "english": "I am very disappointed with...",
+      "register": "general",
+      "example": "Ich bin sehr enttäuscht von der Qualität."
+    },
+    {
+      "id": "b5",
+      "category": "beschwerden",
+      "german": "Ich hätte gerne eine Erklärung dafür.",
+      "english": "I would like an explanation for this.",
+      "register": "formal",
+      "example": "Ich hätte gerne eine Erklärung dafür, warum meine Rechnung so hoch ist."
+    },
+    {
+      "id": "p1",
+      "category": "planung",
+      "german": "Zuerst sollten wir..., dann können wir...",
+      "english": "First we should..., then we can...",
+      "register": "general",
+      "example": "Zuerst sollten wir einkaufen, dann können wir kochen."
+    },
+    {
+      "id": "p2",
+      "category": "planung",
+      "german": "Wann passt es dir/Ihnen am besten?",
+      "english": "When suits you best?",
+      "register": "general",
+      "example": "Wann passt es dir am besten? Montag oder Dienstag?"
+    },
+    {
+      "id": "p3",
+      "category": "planung",
+      "german": "Ich würde vorschlagen, dass wir uns um ... Uhr treffen.",
+      "english": "I would suggest that we meet at ... o'clock.",
+      "register": "formal",
+      "example": "Ich würde vorschlagen, dass wir uns um 14 Uhr treffen."
+    },
+    {
+      "id": "p4",
+      "category": "planung",
+      "german": "Hast du am ... Zeit?",
+      "english": "Do you have time on ...?",
+      "register": "informal",
+      "example": "Hast du am Samstag Zeit?"
+    },
+    {
+      "id": "p5",
+      "category": "planung",
+      "german": "Wir müssen noch klären, wer ... macht.",
+      "english": "We still need to clarify who does ...",
+      "register": "general",
+      "example": "Wir müssen noch klären, wer die Getränke mitbringt."
+    },
+    {
+      "id": "e1",
+      "category": "erzaehlen",
+      "german": "Ich möchte euch/Ihnen erzählen, wie...",
+      "english": "I would like to tell you how...",
+      "register": "general",
+      "example": "Ich möchte euch erzählen, wie mein Urlaub war."
+    },
+    {
+      "id": "e2",
+      "category": "erzaehlen",
+      "german": "Es ist mir ... passiert.",
+      "english": "Something ... happened to me.",
+      "register": "general",
+      "example": "Es ist mir etwas Lustiges passiert."
+    },
+    {
+      "id": "e3",
+      "category": "erzaehlen",
+      "german": "Stell dir vor, ...",
+      "english": "Imagine, ...",
+      "register": "informal",
+      "example": "Stell dir vor, ich habe meinen Chef im Supermarkt getroffen!"
+    },
+    {
+      "id": "e4",
+      "category": "erzaehlen",
+      "german": "Zuerst..., danach..., schließlich...",
+      "english": "First..., after that..., finally...",
+      "register": "general",
+      "example": "Zuerst bin ich aufgestanden, danach habe ich gefrühstückt, schließlich bin ich zur Arbeit gegangen."
+    },
+    {
+      "id": "e5",
+      "category": "erzaehlen",
+      "german": "Das Ergebnis war, dass...",
+      "english": "The result was that...",
+      "register": "formal",
+      "example": "Das Ergebnis war, dass wir den Vertrag bekommen haben."
+    }
+  ]
+}

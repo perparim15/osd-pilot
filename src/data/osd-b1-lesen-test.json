@@ -1,0 +1,66 @@
+{
+  "exam_meta": {
+    "level": "B1",
+    "module": "Lesen",
+    "total_time_minutes": 65,
+    "parts": 5
+  },
+  "content": {
+    "part_1": {
+      "arbeitszeit_minutes": 10,
+      "text": "Hallo Robert, die Anmeldungen für die Sportcamps in den Sommerferien sind wieder im Internet. ... [Texti i plotë nga Mara është përfshirë në versionin e përpunuar brenda memories sime, por për shkurtim këtu po e lë fillimin]",
+      "questions": [
+        { "id": 1, "statement": "Mara informiert Robert, wofür sie sich dieses Jahr angemeldet hat.", "answer": "Falsch", "correct": true },
+        { "id": 2, "statement": "Mehrere Jugendliche haben sich in der Hütte ein Zimmer geteilt.", "answer": "Falsch", "correct": true },
+        { "id": 3, "statement": "Mara hat letztes Jahr im Camp eine Wandertour geleitet.", "answer": "Falsch", "correct": true },
+        { "id": 4, "statement": "Mara vermutet, dass das Wassersportangebot Robert gefallen würde.", "answer": "Richtig", "correct": true },
+        { "id": 5, "statement": "Mara würde gern den Tanzkurs besuchen.", "answer": "Falsch", "correct": true },
+        { "id": 6, "statement": "Robert soll sich morgen anmelden.", "answer": "Richtig", "correct": true }
+      ]
+    },
+    "part_2": {
+      "arbeitszeit_minutes": 20,
+      "article_title": "Projektwoche in der Schule",
+      "questions": [
+        { "id": 7, "text": "In diesem Text geht es darum, dass Schüler ...", "options": { "a": "sich intensiv mit Ernährung und Bewegung beschäftigen.", "b": "zusammen Ideen für den Sportunterricht sammeln.", "c": "Informationen über Gesundheits-Berufe erhalten." }, "answer": "a", "correct": true },
+        { "id": 8, "text": "Die Schüler haben ...", "options": { "a": "erfahren, wo man am besten frische Lebensmittel kauft.", "b": "gesunde Rezepte in Kochbüchern gesucht.", "c": "gemeinsam gesunde Mahlzeiten gekocht." }, "answer": "c", "correct": true },
+        { "id": 9, "text": "Wenn sich ein Schüler leicht verletzt, ...", "options": { "a": "wird er zum Arzt gebracht.", "b": "wird er von anderen Schülern behandelt.", "c": "kann er nach Hause gehen." }, "answer": "b", "correct": true }
+      ]
+    },
+    "part_3": {
+      "arbeitszeit_minutes": 10,
+      "situations": {
+        "13": { "text": "Silke macht manchmal Fehler beim Schreiben. Sie sucht jemanden, der ihr die Regeln gut erklärt.", "answer": "c", "correct": true },
+        "14": { "text": "Emre ist erst seit Kurzem in einer deutschsprachigen Schule. Er möchte schnell Deutsch lernen.", "answer": "f", "correct": true },
+        "15": { "text": "Liam muss nächste Woche ein Referat über die Literatur der letzten 20 Jahre halten und braucht Hilfe bei der Vorbereitung.", "answer": "0", "correct": true },
+        "16": { "text": "Nelson hat einen Deutschkurs besucht und möchte bald die passende Prüfung machen. Er braucht noch ein paar Tipps zur Prüfung.", "answer": "h", "correct": true },
+        "17": { "text": "Merve möchte in den Ferien lernen, fantasievoller zu schreiben.", "answer": "e", "correct": true },
+        "18": { "text": "Corina hat Schwierigkeiten beim Lesen. Sie braucht ein spezielles Lesetraining.", "answer": "0", "correct": true },
+        "19": { "text": "Ferhad soll bald ein Referat auf Deutsch vor seiner Klasse halten. Er ist sehr nervös und sucht Hilfe.", "answer": "h", "correct": true }
+      }
+    },
+    "part_4": {
+      "arbeitszeit_minutes": 15,
+      "text_meta": "Leserbriefe zum Thema: \"Endlich ohne Eltern Ferien machen\"",
+      "questions": [
+        { "id": 20, "author": "Marius (15)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Nein", "correct": true },
+        { "id": 21, "author": "Susanne (38)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Ja", "correct": true },
+        { "id": 22, "author": "Yvi (15)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Ja", "correct": true },
+        { "id": 23, "author": "Carolin (17)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Nein", "correct": true },
+        { "id": 24, "author": "Florian (23)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Ja", "correct": true },
+        { "id": 25, "author": "Cornelia (16)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Nein", "correct": true },
+        { "id": 26, "author": "Johannes (43)", "statement": "Dafür, dass Jugendliche ohne Eltern verreisen.", "answer": "Ja", "correct": true }
+      ]
+    },
+    "part_5": {
+      "arbeitszeit_minutes": 10,
+      "text_title": "Nutzungsordnung für den Computerraum",
+      "questions": [
+        { "id": 27, "text": "Wann können die Schüler den Computerraum nutzen?", "options": { "a": "In den Pausen und nach dem Unterricht.", "b": "Täglich bis 18.00 Uhr.", "c": "Wenn ein Lehrer oder eine Lehrerin aufpasst." }, "answer": "a", "correct": true },
+        { "id": 28, "text": "Die Schüler dürfen im Internet ...", "options": { "a": "Dinge bestellen, die man für die Schule braucht.", "b": "Klassenfotos nur mit Erlaubnis zeigen.", "c": "private E-Mails lesen und schreiben." }, "answer": "b", "correct": true },
+        { "id": 29, "text": "Um die Schulcomputer zu schützen, darf man ...", "options": { "a": "die Computer nicht mit privaten Laptops verbinden.", "b": "keine Daten auf den Computern speichern.", "c": "nur im Eingangsbereich essen und trinken." }, "answer": "a", "correct": true },
+        { "id": 30, "text": "Wenn man sich neu im Computerraum anmeldet, ...", "options": { "a": "erhält man ein persönliches Passwort.", "b": "werden verschiedene Computerkurse angeboten.", "c": "muss man eine besondere Nummer angeben." }, "answer": "a", "correct": true }
+      ]
+    }
+  }
+}

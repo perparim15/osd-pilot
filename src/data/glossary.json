@@ -1,0 +1,412 @@
+{
+  "categories": [
+    { "id": "robotics", "name": "Robotik", "nameEn": "Robotics" },
+    { "id": "automation", "name": "Automatisierung", "nameEn": "Automation" },
+    { "id": "mechatronics", "name": "Mechatronik", "nameEn": "Mechatronics" },
+    { "id": "logistics", "name": "Logistik & Intralogistik", "nameEn": "Logistics" },
+    { "id": "electrical", "name": "Elektrotechnik", "nameEn": "Electrical Engineering" },
+    { "id": "alltag", "name": "Alltag & B1", "nameEn": "Daily Life & B1" }
+  ],
+  "entries": [
+    {
+      "id": "g1",
+      "german": "der Roboter",
+      "plural": "die Roboter",
+      "english": "robot",
+      "category": "robotics",
+      "example": "Der Roboter schweißt die Karosserieteile zusammen."
+    },
+    {
+      "id": "g2",
+      "german": "der Greifer",
+      "plural": "die Greifer",
+      "english": "gripper",
+      "category": "robotics",
+      "example": "Der Greifer nimmt das Werkstück vom Förderband auf."
+    },
+    {
+      "id": "g3",
+      "german": "die Achse",
+      "plural": "die Achsen",
+      "english": "axis",
+      "category": "robotics",
+      "example": "Dieser Roboter hat sechs Achsen für maximale Flexibilität."
+    },
+    {
+      "id": "g4",
+      "german": "der Sensor",
+      "plural": "die Sensoren",
+      "english": "sensor",
+      "category": "robotics",
+      "example": "Der Sensor erkennt die Position des Werkstücks."
+    },
+    {
+      "id": "g5",
+      "german": "die Steuerung",
+      "plural": "die Steuerungen",
+      "english": "controller / control system",
+      "category": "automation",
+      "example": "Die Steuerung regelt den gesamten Produktionsprozess."
+    },
+    {
+      "id": "g6",
+      "german": "die SPS (Speicherprogrammierbare Steuerung)",
+      "plural": "die SPSen",
+      "english": "PLC (Programmable Logic Controller)",
+      "category": "automation",
+      "example": "Die SPS steuert die Förderbänder automatisch."
+    },
+    {
+      "id": "g7",
+      "german": "das Förderband",
+      "plural": "die Förderbänder",
+      "english": "conveyor belt",
+      "category": "logistics",
+      "example": "Das Förderband transportiert die Pakete zur Verpackungsstation."
+    },
+    {
+      "id": "g8",
+      "german": "der Antrieb",
+      "plural": "die Antriebe",
+      "english": "drive / motor",
+      "category": "mechatronics",
+      "example": "Der elektrische Antrieb hat eine Leistung von 5 kW."
+    },
+    {
+      "id": "g9",
+      "german": "das Getriebe",
+      "plural": "die Getriebe",
+      "english": "gearbox / transmission",
+      "category": "mechatronics",
+      "example": "Das Getriebe überträgt die Kraft vom Motor auf die Räder."
+    },
+    {
+      "id": "g10",
+      "german": "die Wartung",
+      "plural": "die Wartungen",
+      "english": "maintenance",
+      "category": "mechatronics",
+      "example": "Regelmäßige Wartung verlängert die Lebensdauer der Maschine."
+    },
+    {
+      "id": "g11",
+      "german": "die Inbetriebnahme",
+      "plural": "die Inbetriebnahmen",
+      "english": "commissioning",
+      "category": "automation",
+      "example": "Die Inbetriebnahme der neuen Anlage dauert zwei Wochen."
+    },
+    {
+      "id": "g12",
+      "german": "das Werkstück",
+      "plural": "die Werkstücke",
+      "english": "workpiece",
+      "category": "mechatronics",
+      "example": "Das Werkstück wird auf der CNC-Maschine bearbeitet."
+    },
+    {
+      "id": "g13",
+      "german": "die Schnittstelle",
+      "plural": "die Schnittstellen",
+      "english": "interface",
+      "category": "automation",
+      "example": "Die Schnittstelle verbindet die SPS mit dem Roboter."
+    },
+    {
+      "id": "g14",
+      "german": "der Schaltschrank",
+      "plural": "die Schaltschränke",
+      "english": "control cabinet / switchboard",
+      "category": "electrical",
+      "example": "Im Schaltschrank befinden sich alle elektrischen Komponenten."
+    },
+    {
+      "id": "g15",
+      "german": "das Shuttle",
+      "plural": "die Shuttles",
+      "english": "shuttle (TGW term)",
+      "category": "logistics",
+      "example": "Das Shuttle transportiert die Behälter im Lager automatisch."
+    },
+    {
+      "id": "g16",
+      "german": "der Behälter",
+      "plural": "die Behälter",
+      "english": "container / tote",
+      "category": "logistics",
+      "example": "Der Behälter wird vom Shuttle zum Kommissionierplatz gebracht."
+    },
+    {
+      "id": "g17",
+      "german": "die Kommissionierung",
+      "plural": "die Kommissionierungen",
+      "english": "order picking",
+      "category": "logistics",
+      "example": "Die Kommissionierung erfolgt halbautomatisch mit Pick-by-Light."
+    },
+    {
+      "id": "g18",
+      "german": "der Frequenzumrichter",
+      "plural": "die Frequenzumrichter",
+      "english": "frequency converter / VFD",
+      "category": "electrical",
+      "example": "Der Frequenzumrichter regelt die Drehzahl des Motors stufenlos."
+    },
+    {
+      "id": "g19",
+      "german": "die Pneumatik",
+      "plural": "—",
+      "english": "pneumatics",
+      "category": "mechatronics",
+      "example": "Die Pneumatik wird für den Greifer des Roboters eingesetzt."
+    },
+    {
+      "id": "g20",
+      "german": "die Fehlerdiagnose",
+      "plural": "die Fehlerdiagnosen",
+      "english": "fault diagnosis / troubleshooting",
+      "category": "automation",
+      "example": "Die Fehlerdiagnose hat ergeben, dass ein Sensor defekt ist."
+    },
+    {
+      "id": "g21",
+      "german": "das Regalbediengerät",
+      "plural": "die Regalbediengeräte",
+      "english": "stacker crane / AS/RS",
+      "category": "logistics",
+      "example": "Das Regalbediengerät lagert die Paletten vollautomatisch ein."
+    },
+    {
+      "id": "g22",
+      "german": "die Fördertechnik",
+      "plural": "—",
+      "english": "conveyor technology",
+      "category": "logistics",
+      "example": "Die Fördertechnik verbindet alle Bereiche des Lagers."
+    },
+    {
+      "id": "g23",
+      "german": "der Aktor",
+      "plural": "die Aktoren",
+      "english": "actuator",
+      "category": "mechatronics",
+      "example": "Der Aktor wandelt elektrische Signale in Bewegung um."
+    },
+    {
+      "id": "g24",
+      "german": "die Sicherheitstechnik",
+      "plural": "—",
+      "english": "safety technology",
+      "category": "automation",
+      "example": "Die Sicherheitstechnik schützt die Mitarbeiter vor Verletzungen."
+    },
+    {
+      "id": "g25",
+      "german": "der Schaltplan",
+      "plural": "die Schaltpläne",
+      "english": "circuit diagram / wiring diagram",
+      "category": "electrical",
+      "example": "Der Elektriker liest den Schaltplan, um den Fehler zu finden."
+    },
+    {
+      "id": "g26",
+      "german": "die Drehzahl",
+      "plural": "die Drehzahlen",
+      "english": "rotational speed / RPM",
+      "category": "mechatronics",
+      "example": "Die Drehzahl des Motors beträgt 1500 Umdrehungen pro Minute."
+    },
+    {
+      "id": "g27",
+      "german": "das Lager",
+      "plural": "die Lager",
+      "english": "bearing / warehouse",
+      "category": "logistics",
+      "example": "Das automatische Lager hat eine Kapazität von 50.000 Behältern."
+    },
+    {
+      "id": "g28",
+      "german": "die Kalibrierung",
+      "plural": "die Kalibrierungen",
+      "english": "calibration",
+      "category": "robotics",
+      "example": "Nach der Kalibrierung arbeitet der Roboter mit höchster Genauigkeit."
+    },
+    {
+      "id": "g29",
+      "german": "der Prüfstand",
+      "plural": "die Prüfstände",
+      "english": "test bench",
+      "category": "mechatronics",
+      "example": "Auf dem Prüfstand wird die Motorleistung gemessen."
+    },
+    {
+      "id": "g30",
+      "german": "die Leiterplatte",
+      "plural": "die Leiterplatten",
+      "english": "printed circuit board (PCB)",
+      "category": "electrical",
+      "example": "Die Leiterplatte enthält alle elektronischen Bauteile der Steuerung."
+    },
+    {
+      "id": "g31",
+      "german": "die Wohnung",
+      "plural": "die Wohnungen",
+      "english": "apartment",
+      "category": "alltag",
+      "example": "Ich suche eine Wohnung in der Nähe von meiner Arbeit."
+    },
+    {
+      "id": "g32",
+      "german": "die Bewerbung",
+      "plural": "die Bewerbungen",
+      "english": "application (job)",
+      "category": "alltag",
+      "example": "Ich habe gestern eine Bewerbung für die neue Stelle geschickt."
+    },
+    {
+      "id": "g33",
+      "german": "der Lebenslauf",
+      "plural": "die Lebensläufe",
+      "english": "CV / resume",
+      "category": "alltag",
+      "example": "Mein Lebenslauf enthält alle wichtigen Informationen über meine Ausbildung."
+    },
+    {
+      "id": "g34",
+      "german": "die Ausbildung",
+      "plural": "die Ausbildungen",
+      "english": "training / apprenticeship",
+      "category": "alltag",
+      "example": "Die Ausbildung zum Mechatroniker dauert drei Jahre."
+    },
+    {
+      "id": "g35",
+      "german": "der Termin",
+      "plural": "die Termine",
+      "english": "appointment",
+      "category": "alltag",
+      "example": "Ich habe morgen einen Termin beim Arzt."
+    },
+    {
+      "id": "g36",
+      "german": "die Versicherung",
+      "plural": "die Versicherungen",
+      "english": "insurance",
+      "category": "alltag",
+      "example": "In Österreich braucht man eine Krankenversicherung."
+    },
+    {
+      "id": "g37",
+      "german": "die Anmeldung",
+      "plural": "die Anmeldungen",
+      "english": "registration",
+      "category": "alltag",
+      "example": "Die Anmeldung für den Deutschkurs ist ab nächster Woche möglich."
+    },
+    {
+      "id": "g38",
+      "german": "das Zeugnis",
+      "plural": "die Zeugnisse",
+      "english": "certificate / report card",
+      "category": "alltag",
+      "example": "Für die Bewerbung brauche ich mein Schulzeugnis."
+    },
+    {
+      "id": "g39",
+      "german": "die Überstunde",
+      "plural": "die Überstunden",
+      "english": "overtime",
+      "category": "alltag",
+      "example": "Letzte Woche habe ich viele Überstunden gemacht."
+    },
+    {
+      "id": "g40",
+      "german": "der Arbeitsvertrag",
+      "plural": "die Arbeitsverträge",
+      "english": "employment contract",
+      "category": "alltag",
+      "example": "Im Arbeitsvertrag steht, wie viele Urlaubstage ich habe."
+    },
+    {
+      "id": "g41",
+      "german": "die Krankmeldung",
+      "plural": "die Krankmeldungen",
+      "english": "sick note",
+      "category": "alltag",
+      "example": "Bitte bringen Sie die Krankmeldung innerhalb von drei Tagen."
+    },
+    {
+      "id": "g42",
+      "german": "das Visum",
+      "plural": "die Visa",
+      "english": "visa",
+      "category": "alltag",
+      "example": "Ich brauche ein Visum, um in Österreich arbeiten zu dürfen."
+    },
+    {
+      "id": "g43",
+      "german": "der Mietvertrag",
+      "plural": "die Mietverträge",
+      "english": "rental agreement",
+      "category": "alltag",
+      "example": "Der Mietvertrag wurde für ein Jahr unterschrieben."
+    },
+    {
+      "id": "g44",
+      "german": "die Rechnung",
+      "plural": "die Rechnungen",
+      "english": "bill / invoice",
+      "category": "alltag",
+      "example": "Können Sie mir bitte die Rechnung bringen?"
+    },
+    {
+      "id": "g45",
+      "german": "die Nachhilfe",
+      "plural": "—",
+      "english": "tutoring",
+      "category": "alltag",
+      "example": "Meine Tochter bekommt Nachhilfe in Mathematik."
+    },
+    {
+      "id": "g46",
+      "german": "der Kollege / die Kollegin",
+      "plural": "die Kollegen / die Kolleginnen",
+      "english": "colleague",
+      "category": "alltag",
+      "example": "Mein Kollege hat mir bei dem Projekt geholfen."
+    },
+    {
+      "id": "g47",
+      "german": "die Überweisung",
+      "plural": "die Überweisungen",
+      "english": "bank transfer / referral",
+      "category": "alltag",
+      "example": "Ich mache die Überweisung für die Miete jeden Monat."
+    },
+    {
+      "id": "g48",
+      "german": "der Lichtschutzschalter",
+      "plural": "die Lichtschutzschalter",
+      "english": "circuit breaker",
+      "category": "electrical",
+      "example": "Der Lichtschutzschalter hat die Anlage automatisch abgeschaltet."
+    },
+    {
+      "id": "g49",
+      "german": "der Cobot (kollaborativer Roboter)",
+      "plural": "die Cobots",
+      "english": "collaborative robot",
+      "category": "robotics",
+      "example": "Der Cobot arbeitet direkt neben dem Mitarbeiter ohne Schutzzone."
+    },
+    {
+      "id": "g50",
+      "german": "das Palettierungssystem",
+      "plural": "die Palettierungssysteme",
+      "english": "palletizing system",
+      "category": "logistics",
+      "example": "Das Palettierungssystem stapelt die Kartons automatisch auf die Palette."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "challenges": [
+    {
+      "id": "s1",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Ich", "gehe", "jeden Tag", "zur Arbeit"],
+      "translation": "I go to work every day.",
+      "hint": "Hauptsatz: Subject + Verb + Time + Place"
+    },
+    {
+      "id": "s2",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Der Roboter", "schweißt", "die Teile", "zusammen"],
+      "translation": "The robot welds the parts together.",
+      "hint": "Hauptsatz with separable verb: schweißt...zusammen"
+    },
+    {
+      "id": "s3",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Ich weiß,", "dass", "der Sensor", "nicht richtig", "funktioniert"],
+      "translation": "I know that the sensor doesn't work correctly.",
+      "hint": "Nebensatz: dass + Subject + ... + Verb (end)"
+    },
+    {
+      "id": "s4",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Er fragt,", "ob", "die Maschine", "heute", "repariert werden", "kann"],
+      "translation": "He asks whether the machine can be repaired today.",
+      "hint": "Nebensatz: ob + Subject + Time + ... + Modal verb (end)"
+    },
+    {
+      "id": "s5",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Morgen", "fahre", "ich", "nach Wien"],
+      "translation": "Tomorrow I'm going to Vienna.",
+      "hint": "Time at position 1 → Verb stays position 2, Subject moves to 3"
+    },
+    {
+      "id": "s6",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Wir warten,", "bis", "der Techniker", "die Anlage", "überprüft hat"],
+      "translation": "We wait until the technician has checked the system.",
+      "hint": "Nebensatz: bis + Subject + Object + Verb (end)"
+    },
+    {
+      "id": "s7",
+      "type": "hauptsatz",
+      "difficulty": "medium",
+      "correctOrder": ["Der Techniker", "muss", "das Förderband", "sofort", "reparieren"],
+      "translation": "The technician must repair the conveyor belt immediately.",
+      "hint": "Modal verb: muss at position 2, infinitive at the end"
+    },
+    {
+      "id": "s8",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Sie erklärt,", "dass", "sie", "gestern", "den Schaltplan", "gelesen hat"],
+      "translation": "She explains that she read the circuit diagram yesterday.",
+      "hint": "Nebensatz with Perfekt: auxiliary (hat) at the very end"
+    },
+    {
+      "id": "s9",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Die Wartung", "findet", "jeden Monat", "statt"],
+      "translation": "The maintenance takes place every month.",
+      "hint": "Separable verb: findet...statt"
+    },
+    {
+      "id": "s10",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Ich möchte wissen,", "wann", "die Inbetriebnahme", "der neuen Anlage", "beginnen", "soll"],
+      "translation": "I would like to know when the commissioning of the new system should begin.",
+      "hint": "W-Frage as Nebensatz: wann + Subject + ... + Verb (end)"
+    },
+    {
+      "id": "s11",
+      "type": "hauptsatz",
+      "difficulty": "medium",
+      "correctOrder": ["Gestern", "hat", "der Roboter", "drei Stunden lang", "fehlerfrei", "gearbeitet"],
+      "translation": "Yesterday the robot worked flawlessly for three hours.",
+      "hint": "Perfekt with Time-first: Time + hat + Subject + ... + Partizip II"
+    },
+    {
+      "id": "s12",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Er sagt,", "dass", "er", "nächste Woche", "nach Graz", "fahren", "wird"],
+      "translation": "He says that he will go to Graz next week.",
+      "hint": "Nebensatz with Futur: wird at the very end"
+    },
+    {
+      "id": "s13",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Meine Schwester", "wohnt", "in Salzburg"],
+      "translation": "My sister lives in Salzburg.",
+      "hint": "Hauptsatz: Subject + Verb + Place"
+    },
+    {
+      "id": "s14",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Wir", "treffen", "uns", "um 15 Uhr"],
+      "translation": "We are meeting at 3 PM.",
+      "hint": "Reflexive verb: treffen + uns, time at the end"
+    },
+    {
+      "id": "s15",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Ich bleibe zu Hause,", "weil", "ich", "krank", "bin"],
+      "translation": "I'm staying at home because I am sick.",
+      "hint": "Nebensatz: weil + Subject + Adjective + Verb (end)"
+    },
+    {
+      "id": "s16",
+      "type": "hauptsatz",
+      "difficulty": "medium",
+      "correctOrder": ["Am Wochenende", "möchte", "ich", "ins Kino", "gehen"],
+      "translation": "On the weekend I would like to go to the cinema.",
+      "hint": "Time-first + Modal: Time + möchte + Subject + Place + Infinitiv"
+    },
+    {
+      "id": "s17",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Sie fragt,", "ob", "er", "morgen", "Zeit", "hat"],
+      "translation": "She asks if he has time tomorrow.",
+      "hint": "Nebensatz: ob + Subject + Time + Object + Verb (end)"
+    },
+    {
+      "id": "s18",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Das Kind", "spielt", "im Garten"],
+      "translation": "The child is playing in the garden.",
+      "hint": "Hauptsatz: Subject + Verb + Place"
+    },
+    {
+      "id": "s19",
+      "type": "hauptsatz",
+      "difficulty": "medium",
+      "correctOrder": ["Heute", "habe", "ich", "einen Brief", "geschrieben"],
+      "translation": "Today I wrote a letter.",
+      "hint": "Perfekt with Time-first: Time + habe + Subject + Object + Partizip II"
+    },
+    {
+      "id": "s20",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Er hat gesagt,", "dass", "er", "morgen", "nicht", "kommen", "kann"],
+      "translation": "He said that he cannot come tomorrow.",
+      "hint": "Nebensatz with Modal: dass + Subject + Time + Negation + Infinitiv + Modal (end)"
+    },
+    {
+      "id": "s21",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Ich", "kaufe", "im Supermarkt", "Brot und Milch"],
+      "translation": "I buy bread and milk at the supermarket.",
+      "hint": "Hauptsatz: Subject + Verb + Place + Object"
+    },
+    {
+      "id": "s22",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Ich lerne Deutsch,", "damit", "ich", "in Österreich", "arbeiten", "kann"],
+      "translation": "I'm learning German so that I can work in Austria.",
+      "hint": "Nebensatz: damit + Subject + Place + Infinitiv + Modal (end)"
+    },
+    {
+      "id": "s23",
+      "type": "hauptsatz",
+      "difficulty": "hard",
+      "correctOrder": ["Nachdem", "ich gegessen habe,", "gehe", "ich", "spazieren"],
+      "translation": "After I have eaten, I go for a walk.",
+      "hint": "Temporal clause first → inverted main clause: Verb + Subject"
+    },
+    {
+      "id": "s24",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Der Zug", "kommt", "um acht Uhr", "an"],
+      "translation": "The train arrives at eight o'clock.",
+      "hint": "Separable verb: kommt...an"
+    },
+    {
+      "id": "s25",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Obwohl", "es", "sehr kalt", "ist,", "gehen", "wir", "schwimmen"],
+      "translation": "Although it is very cold, we go swimming.",
+      "hint": "Obwohl-clause → inverted main clause"
+    },
+    {
+      "id": "s26",
+      "type": "hauptsatz",
+      "difficulty": "medium",
+      "correctOrder": ["Mein Freund", "hat", "mir", "ein Geschenk", "gegeben"],
+      "translation": "My friend gave me a present.",
+      "hint": "Perfekt: Subject + hat + Dativ + Akkusativ + Partizip II"
+    },
+    {
+      "id": "s27",
+      "type": "nebensatz",
+      "difficulty": "medium",
+      "correctOrder": ["Ich bin froh,", "dass", "du", "mich", "besuchen", "kommst"],
+      "translation": "I am glad that you are coming to visit me.",
+      "hint": "Nebensatz: dass + Subject + Object + Infinitiv + Verb (end)"
+    },
+    {
+      "id": "s28",
+      "type": "hauptsatz",
+      "difficulty": "hard",
+      "correctOrder": ["Wenn", "ich mehr Geld hätte,", "würde", "ich", "eine Reise", "machen"],
+      "translation": "If I had more money, I would take a trip.",
+      "hint": "Konjunktiv II: Wenn-clause → würde + Subject + Object + Infinitiv"
+    },
+    {
+      "id": "s29",
+      "type": "hauptsatz",
+      "difficulty": "easy",
+      "correctOrder": ["Sie", "liest", "jeden Abend", "ein Buch"],
+      "translation": "She reads a book every evening.",
+      "hint": "Hauptsatz: Subject + Verb + Time + Object"
+    },
+    {
+      "id": "s30",
+      "type": "nebensatz",
+      "difficulty": "hard",
+      "correctOrder": ["Er erzählt,", "dass", "er", "letztes Jahr", "in Deutschland", "studiert", "hat"],
+      "translation": "He tells that he studied in Germany last year.",
+      "hint": "Nebensatz Perfekt: dass + Subject + Time + Place + Partizip II + hat (end)"
+    }
+  ]
+}

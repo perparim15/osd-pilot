@@ -1,26 +1,158 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-osd-bg: #0a0a0a;
+  --color-osd-surface: #111111;
+  --color-osd-surface-2: #1a1a1a;
+  --color-osd-border: #222222;
+  --color-osd-border-glow: #00d4ff33;
+  --color-osd-accent: #00d4ff;
+  --color-osd-accent-dim: #00d4ff80;
+  --color-osd-green: #39ff14;
+  --color-osd-green-dim: #39ff1480;
+  --color-osd-warn: #ff3b3b;
+  --color-osd-warn-dim: #ff3b3b80;
+  --color-osd-amber: #ffb800;
+  --color-osd-text: #e0e0e0;
+  --color-osd-text-dim: #666666;
+  --color-osd-text-muted: #444444;
+  --font-mono: "JetBrains Mono", "Geist Mono", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ===== BASE RESETS ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-osd-bg);
+  color: var(--color-osd-text);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-osd-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-osd-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-osd-accent);
+}
+
+/* ===== GLASSMORPHISM ===== */
+.glass {
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-osd-border);
+}
+
+.glass-hover:hover {
+  border-color: var(--color-osd-accent);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.1), inset 0 0 20px rgba(0, 212, 255, 0.03);
+}
+
+/* ===== GLOW EFFECTS ===== */
+.glow-accent {
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.15), 0 0 45px rgba(0, 212, 255, 0.05);
+}
+
+.glow-green {
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.15), 0 0 45px rgba(57, 255, 20, 0.05);
+}
+
+.glow-warn {
+  box-shadow: 0 0 15px rgba(255, 59, 59, 0.2), 0 0 45px rgba(255, 59, 59, 0.08);
+}
+
+.text-glow-accent {
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 10px rgba(57, 255, 20, 0.5);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(0, 212, 255, 0.15); }
+  50% { box-shadow: 0 0 30px rgba(0, 212, 255, 0.3); }
+}
+
+@keyframes scan-line {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes float-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes count-pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.animate-flicker {
+  animation: flicker 4s ease-in-out infinite;
+}
+
+.animate-float-in {
+  animation: float-in 0.5s ease-out forwards;
+}
+
+.animate-count-pulse {
+  animation: count-pulse 0.5s ease-out;
+}
+
+/* ===== HEALTH RING ===== */
+.health-ring {
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+/* ===== FOCUS MODE OVERLAY ===== */
+.focus-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--color-osd-bg);
+}
+
+/* ===== SELECTION ===== */
+::selection {
+  background: rgba(0, 212, 255, 0.3);
+  color: white;
+}
+
+/* ===== STATUS BADGE ===== */
+.badge-general { background: rgba(0, 212, 255, 0.15); color: var(--color-osd-accent); border: 1px solid rgba(0, 212, 255, 0.3); }
+.badge-formal { background: rgba(139, 92, 246, 0.15); color: #a78bfa; border: 1px solid rgba(139, 92, 246, 0.3); }
+.badge-informal { background: rgba(57, 255, 20, 0.15); color: var(--color-osd-green); border: 1px solid rgba(57, 255, 20, 0.3); }
+.badge-austrian { background: rgba(255, 184, 0, 0.15); color: var(--color-osd-amber); border: 1px solid rgba(255, 184, 0, 0.3); }
